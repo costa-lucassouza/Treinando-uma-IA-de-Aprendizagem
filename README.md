@@ -61,7 +61,7 @@ Conteúdos voltados à educação física e à saúde.
 Explicações práticas para iniciantes.
 Discussões sobre alimentação, treinamento e recuperação.
 
-*Observação: a experiência dos especialistas não substitui a verificação científica das recomendações nem o acompanhamento individual por profissionais habilitados.*
+> Observação: a experiência dos especialistas não substitui a verificação científica das recomendações nem o acompanhamento individual por profissionais habilitados.*
 
 ## 3. Ferramenta utilizada
 
@@ -131,7 +131,7 @@ A ferramenta apresentou uma proposta de planejamento progressivo, envolvendo:
 
 **Fonte relacionada: vídeo Projeto de 5 Meses para Obesos, de Leandro Twin.**
 
-*A estrutura apresentada pela IA deve ser interpretada como uma proposta de estudo, não como um protocolo médico validado.*
+> A estrutura apresentada pela IA deve ser interpretada como uma proposta de estudo, não como um protocolo médico validado.*
 
 ### Pergunta 3: Qual deve ser a rotina de musculação e cardio?
 
@@ -175,7 +175,7 @@ Também destacou a preparação antecipada de marmitas como estratégia para fac
 
 **Fontes relacionadas: conteúdos sobre dietas para iniciantes, emagrecimento e alimentação de trabalhadores noturnos.**
 
-*As quantidades e necessidades nutricionais devem ser avaliadas individualmente por nutricionista.*
+> As quantidades e necessidades nutricionais devem ser avaliadas individualmente por nutricionista.*
 
 ## 6. Resultados do aprendizado
 
@@ -193,7 +193,7 @@ Um aprendizado importante foi perceber que as respostas geradas pela IA precisam
 
 ## 7. Link do NotebookLM
 
-O notebook utilizado neste projeto está disponível no endereço:
+### O notebook utilizado neste projeto está disponível no endereço:
 
 📓 Acessar NotebookLM: [Metodologia de Emagrecimento e Musculação para Trabalhadores Noturnos](https://notebook.google.com/notebook/12af0030-0150-463b-861b-28a8b05f71fc)
 
